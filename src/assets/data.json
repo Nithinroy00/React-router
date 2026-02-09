@@ -1,0 +1,28 @@
+{
+    "jobs":[
+        {
+            "id":1,
+            "title":"react developer",
+            "salary":"50000",
+            "location":"hyderabad"
+        },
+        {
+            "id":2,
+            "title":"fullstack developer",
+            "salary":"90000",
+            "location":"hyderabad"
+        },
+        {
+            "id":3,
+            "title":"frontend developer",
+            "salary":"40000",
+            "location":"hyderabad"
+        },
+        {
+            "id":4,
+            "title":"backend developer",
+            "salary":"60000",
+            "location":"hyderabad"
+        }
+    ]
+}
